@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="3.9.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v3.9.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#TTL" name="6"/>
+  <lib desc="#TCL" name="7"/>
+  <lib desc="#Base" name="8"/>
+  <lib desc="#BFH-Praktika" name="9"/>
+  <lib desc="#Input/Output-Extra" name="10"/>
+  <lib desc="#Soc" name="11"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="8" map="Button2" name="Poke Tool"/>
+    <tool lib="8" map="Button3" name="Menu Tool"/>
+    <tool lib="8" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="8" name="Poke Tool"/>
+    <tool lib="8" name="Edit Tool"/>
+    <tool lib="8" name="Wiring Tool"/>
+    <tool lib="8" name="Text Tool"/>
+    <sep/>
+    <tool lib="0" name="Pin"/>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+    </tool>
+    <sep/>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+    <tool lib="1" name="XOR Gate"/>
+    <tool lib="1" name="NAND Gate"/>
+    <tool lib="1" name="NOR Gate"/>
+    <sep/>
+    <tool lib="4" name="D Flip-Flop"/>
+    <tool lib="4" name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(110,220)" name="Constant">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(110,240)" name="Constant"/>
+    <comp lib="0" loc="(130,510)" name="Clock"/>
+    <comp lib="0" loc="(180,490)" name="Constant">
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="0" loc="(180,500)" name="Constant"/>
+    <comp lib="0" loc="(280,240)" name="Constant">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(510,530)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="radix" val="16"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="3" loc="(360,230)" name="Adder"/>
+    <comp lib="4" loc="(170,190)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="label" val="PC"/>
+    </comp>
+    <comp lib="4" loc="(220,440)" name="RAM">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp lib="8" loc="(190,85)" name="Text">
+      <a name="text" val="Noah Tumibay and Chris Bernard"/>
+    </comp>
+    <comp lib="8" loc="(325,50)" name="Text">
+      <a name="text" val="I pledge my honor that I have abided by the Stevens Honor System."/>
+    </comp>
+    <wire from="(110,220)" to="(120,220)"/>
+    <wire from="(110,240)" to="(170,240)"/>
+    <wire from="(130,510)" to="(150,510)"/>
+    <wire from="(140,140)" to="(140,220)"/>
+    <wire from="(140,140)" to="(380,140)"/>
+    <wire from="(140,220)" to="(170,220)"/>
+    <wire from="(150,260)" to="(150,510)"/>
+    <wire from="(150,260)" to="(170,260)"/>
+    <wire from="(150,510)" to="(220,510)"/>
+    <wire from="(180,490)" to="(220,490)"/>
+    <wire from="(180,500)" to="(220,500)"/>
+    <wire from="(220,410)" to="(220,450)"/>
+    <wire from="(220,410)" to="(250,410)"/>
+    <wire from="(230,220)" to="(250,220)"/>
+    <wire from="(250,220)" to="(250,410)"/>
+    <wire from="(250,220)" to="(320,220)"/>
+    <wire from="(280,240)" to="(320,240)"/>
+    <wire from="(360,230)" to="(380,230)"/>
+    <wire from="(380,140)" to="(380,230)"/>
+    <wire from="(460,530)" to="(510,530)"/>
+  </circuit>
+</project>
